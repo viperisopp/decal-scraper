@@ -1,0 +1,18 @@
+[Unit]
+Description=Berkeley DeCal site watcher
+After=network-online.target
+Wants=network-online.target
+ 
+[Service]
+Type=simple
+User=ubuntu
+# Adjust this if you put the project somewhere else on the VM
+WorkingDirectory=/home/ubuntu/claudedecalscraper
+EnvironmentFile=/home/ubuntu/claudedecalscraper/.env
+# Run `which uv` on the VM and paste the real path here if this doesn't match
+ExecStart=/home/ubuntu/.local/bin/uv run watch_decal.py --interval 600
+Restart=on-failure
+RestartSec=30
+ 
+[Install]
+WantedBy=multi-user.target
