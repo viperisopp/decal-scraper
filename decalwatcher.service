@@ -7,8 +7,8 @@ Wants=network-online.target
 Type=simple
 User=ubuntu
 # Adjust this if you put the project somewhere else on the VM
-WorkingDirectory=/home/ubuntu/claudedecalscraper
-EnvironmentFile=/home/ubuntu/claudedecalscraper/.env
+WorkingDirectory=/home/ubuntu/decalscraper
+EnvironmentFile=/home/ubuntu/decalscraper/.env
 # Run `which uv` on the VM and paste the real path here if this doesn't match
 ExecStart=/home/ubuntu/.local/bin/uv run watch_decal.py --interval 600
 Restart=on-failure

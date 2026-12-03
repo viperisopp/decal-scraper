@@ -105,17 +105,6 @@ wheels = [
 ]
 
 [[package]]
-name = "claudedecalscraper"
-version = "0.1.0"
-source = { editable = "." }
-dependencies = [
-    { name = "scrapling", extra = ["fetchers"] },
-]
-
-[package.metadata]
-requires-dist = [{ name = "scrapling", extras = ["fetchers"], specifier = ">=0.4.15" }]
-
-[[package]]
 name = "click"
 version = "8.4.2"
 source = { registry = "https://pypi.org/simple" }
@@ -176,6 +165,17 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/84/0e/0a396c68aa9aa8ef587f01e122d97f5f5f86cfb7dfb133f2de3880f9d7f7/curl_cffi-0.16.1-cp314-cp314t-win_amd64.whl", hash = "sha256:bce01883204353a3301294b53b7b8fa34f1a2ba924b8ddb5e2183724fc3d7966", size = 2029924, upload-time = "2026-08-21T04:50:29.489Z" },
     { url = "https://files.pythonhosted.org/packages/36/1b/0b5be3a9347abba495c249947c3689590bcbd564b5394eb17fd4a1827eff/curl_cffi-0.16.1-cp314-cp314t-win_arm64.whl", hash = "sha256:112c9a536e7c486d4fda35ed992483893b3ac1bb973ebb8ac48ee66d7691dd9a", size = 1779237, upload-time = "2026-08-21T04:50:31.187Z" },
 ]
+
+[[package]]
+name = "decalscraper"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "scrapling", extra = ["fetchers"] },
+]
+
+[package.metadata]
+requires-dist = [{ name = "scrapling", extras = ["fetchers"], specifier = ">=0.4.15" }]
 
 [[package]]
 name = "greenlet"
